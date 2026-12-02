@@ -30,6 +30,6 @@
   </ItemGroup>
   <ItemGroup>
     <!-- Visual plugins return Avalonia controls; keep the version in step with the app. -->
-    <PackageReference Include="Avalonia" Version="12.1.6" />
+    <PackageReference Include="Avalonia" Version="12.2.1" />
   </ItemGroup>
 </Project>
