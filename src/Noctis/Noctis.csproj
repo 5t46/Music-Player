@@ -160,7 +160,7 @@
 
   <!-- Image color extraction (transitive dep of Avalonia.Skia, explicit for compile-time access) -->
   <ItemGroup>
-    <PackageReference Include="SkiaSharp" Version="3.119.4" />
+    <PackageReference Include="SkiaSharp" Version="4.158.0" />
   </ItemGroup>
 
   <!-- JSON persistence. System.Text.Json needs no PackageReference on net10.0:

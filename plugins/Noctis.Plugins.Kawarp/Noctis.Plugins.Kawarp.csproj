@@ -22,7 +22,7 @@
     </ProjectReference>
     <!-- Compile-time only: the host already carries these exact versions and shares them. -->
     <PackageReference Include="Avalonia.Skia" Version="12.1.6" ExcludeAssets="runtime" />
-    <PackageReference Include="SkiaSharp" Version="3.119.4" ExcludeAssets="runtime" />
+    <PackageReference Include="SkiaSharp" Version="4.158.0" ExcludeAssets="runtime" />
   </ItemGroup>
   <!-- Release builds also write bin/Release/Noctis.Plugins.Kawarp-<version>.zip (DLL + plugin.json). -->
   <Import Project="..\..\samples\PluginPackage.targets" />
